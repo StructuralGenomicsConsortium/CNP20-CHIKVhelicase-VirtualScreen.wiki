@@ -2,4 +2,4 @@ Using [Enamine's REAL compound library](https://enamine.net/compound-collections
 
 ### Unwinding Assay
 
-57 of the 70 compounds were tested in the unwinding assay and none were active - [data here](https://github.com/StructuralGenomicsConsortium/CNP20-CHIKVhelicase-VirtualScreen/blob/main/Raw%20Data/CHIKV%20nsp2%20helicase%20unwindase%20VS%20Nov2023.xlsx).
+57 of the 70 compounds were tested in the unwinding assay and none were active - [data here](https://github.com/StructuralGenomicsConsortium/CNP20-CHIKVhelicase-VirtualScreen/blob/main/Raw%20Data/CHIKV%20nsp2%20helicase%20unwindase%20VS%20Nov2023.xlsx). (Compound RA-0001822 was used as a control, a known active from a parallel project).
