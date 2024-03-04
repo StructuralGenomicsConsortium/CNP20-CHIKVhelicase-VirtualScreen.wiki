@@ -10,7 +10,7 @@ Using [Enamine's REAL compound library](https://enamine.net/compound-collections
 
 ## Antiviral Assay
 
-The 57 compounds were also tested on antiviral assay vs CHIKV and vs VEEV and the highest inhibition observed @ 40 uM was of 29 % vs CHIKV. Data can be found [here] (https://github.com/StructuralGenomicsConsortium/CNP20-CHIKVhelicase-VirtualScreen/blob/main/Raw%20Data/EXP0106_NSP2%20Helicase%20adp_VS_Kostya_CHKV_VEEV_nLuc_Viability_CTG_JS.pptx).
+The 57 compounds were also tested on antiviral assay vs CHIKV and vs VEEV and the highest inhibition observed @ 40 uM was of 29 % vs CHIKV. Data can be found [here](https://github.com/StructuralGenomicsConsortium/CNP20-CHIKVhelicase-VirtualScreen/blob/main/Raw%20Data/EXP0106_NSP2%20Helicase%20adp_VS_Kostya_CHKV_VEEV_nLuc_Viability_CTG_JS.pptx).
 
 
 ## What's next?
